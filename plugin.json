@@ -1,0 +1,23 @@
+{
+  "id": "epic",
+  "name": "Epic Games",
+  "version": "1.0.0",
+  "author": "ruruthegeek",
+  "homepage": "https://store.epicgames.com",
+  "api": 1,
+  "hosts": [
+    "account-public-service-prod03.ol.epicgames.com",
+    "library-service.live.use1a.on.epicgames.com",
+    "catalog-public-service-prod06.ol.epicgames.com"
+  ],
+  "integrations": [{
+    "id": "epic_library",
+    "name": {"en": "Epic Games: owned games", "ja": "Epic Games の所有ゲーム"},
+    "kind": "yank",
+    "every": 1440,
+    "login": "https://www.epicgames.com/id/login?redirectUrl=https%3A%2F%2Fwww.epicgames.com%2Fid%2Fapi%2Fredirect%3FclientId%3D34a02cf8f4414e29b15921876da36f9a%26responseType%3Dcode",
+    "fields": [
+      {"name": "code", "label": {"en": "authorizationCode shown after the login", "ja": "ログイン後に表示される authorizationCode"}, "type": "code", "required": true}
+    ]
+  }]
+}
